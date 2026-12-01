@@ -1,0 +1,58 @@
+#kalender {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+#kalender button {
+  width: 100%;
+  aspect-ratio: 1;
+  font-size: 1.4rem;
+  background: #b3202a;
+  color: #ffd86b;
+  border: 2px solid #ffd86b;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#kalender button.gesperrt {
+  background: #5e1a20;
+  cursor: not-allowed;
+}
+
+#kalender button.offen {
+  background: #fff6dc;
+  color: #12372a;
+}
+#kalender li:has(button.offen) {
+  grid-column: span 2;
+}
+#kalender button.offen {
+  background: #fff6dc;
+  color: #12372a;
+  aspect-ratio: auto;
+  min-height: 100px;
+  padding: 12px;
+  font-size: 1rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+body {
+  margin: 0;
+  padding: 16px;
+  min-height: 100vh;
+  background-color: #0b1a4a;
+  background-image: url('noel.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+h1, #meldung {
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
