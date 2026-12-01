@@ -1,4 +1,4 @@
-# Adventskalender – 24 Tage Mut & Licht
+# Adventskalender : 24 Tage Mut & Licht
 
 Ein kleiner Adventskalender für den Browser.
 Jeden Tag im Dezember kann man ein neues Türchen öffnen.
